@@ -1,36 +1,38 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# OtoPiyasa AI
 
-## Getting Started
+Türkiye'nin yapay zeka destekli araç değerleme ve piyasa analiz platformu.
 
-First, run the development server:
+## Vizyon
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Yapay zeka destekli otomotiv karar platformu olmak.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Misyon
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Türkiye'deki kullanıcıların araç alım-satım kararlarını daha doğru, hızlı ve güvenilir şekilde vermesini sağlamak.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## MVP Özellikleri
 
-## Learn More
+- Modern ana sayfa
+- Araç değerleme formu
+- Tahmini piyasa değeri
+- AI yorumu
+- Güven skoru
+- Kullanıcı üyeliği
+- Admin paneli
 
-To learn more about Next.js, take a look at the following resources:
+## Teknoloji
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Frontend: Next.js
+- Backend: FastAPI
+- Veritabanı: PostgreSQL
+- Yapay Zeka: Python ML
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Sprintler
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Arayüz
+2. Backend
+3. Veritabanı
+4. Yapay zeka
+5. Üyelik
+6. Admin paneli
+7. Yayınlama
